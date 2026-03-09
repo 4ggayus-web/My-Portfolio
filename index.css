@@ -1,0 +1,210 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#071c3a;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.nav-links{
+list-style:none;
+display:flex;
+gap:35px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-size:16px;
+opacity:0.9;
+}
+
+.nav-links a.active{
+border-bottom:2px solid #4da3ff;
+padding-bottom:5px;
+}
+
+.hire-btn{
+background:linear-gradient(90deg,#61d4a5,#4da3ff);
+padding:10px 20px;
+border-radius:25px;
+text-decoration:none;
+color:white;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:40px 8%;
+min-height:85vh;
+position:relative;
+overflow:hidden;
+}
+
+/* Blue curved background */
+
+.hero::before{
+content:"";
+position:absolute;
+left:-200px;
+top:-200px;
+width:900px;
+height:900px;
+background:radial-gradient(circle,#0c3a7c,#051733);
+border-radius:50%;
+z-index:-1;
+}
+
+/* TEXT */
+
+.hero-content{
+max-width:500px;
+}
+
+.intro{
+font-size:28px;
+opacity:0.9;
+}
+
+h1{
+font-size:70px;
+margin:5px 0;
+}
+
+.role{
+color:#5da8ff;
+margin-bottom:10px;
+}
+
+h2{
+font-size:38px;
+margin-bottom:10px;
+}
+
+.skills{
+margin-top:10px;
+opacity:0.9;
+}
+
+.description{
+margin-top:15px;
+line-height:1.6;
+opacity:0.85;
+}
+
+/* BUTTONS */
+
+.buttons{
+margin-top:25px;
+display:flex;
+gap:15px;
+}
+
+.btn{
+padding:12px 22px;
+border-radius:25px;
+text-decoration:none;
+font-weight:600;
+}
+
+.work{
+background:linear-gradient(90deg,#61d4a5,#4da3ff);
+color:white;
+}
+
+.hire{
+border:1px solid white;
+color:white;
+}
+
+/* SOCIAL */
+
+.socials{
+margin-top:25px;
+display:flex;
+gap:20px;
+font-size:20px;
+}
+
+/* IMAGE */
+
+.hero-image img{
+width:500px;
+border-radius:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-image img{
+width:350px;
+margin-top:40px;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+
+
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.nav-links{
+position:absolute;
+top:80px;
+right:0;
+background:#071c3a;
+width:200px;
+flex-direction:column;
+align-items:center;
+padding:20px;
+display:none;
+}
+
+.nav-links.show{
+display:flex;
+}
+
+.menu-toggle{
+display:block;
+}
+
+}

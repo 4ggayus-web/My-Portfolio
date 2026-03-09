@@ -1,0 +1,183 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: "Segoe UI", sans-serif;
+}
+
+body{
+
+background: linear-gradient(135deg,#10144b,#2d3db6);
+color:white;
+min-height:100vh;
+
+}
+
+
+/* HEADER */
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav a{
+
+margin:0 15px;
+text-decoration:none;
+color:white;
+opacity:.8;
+
+}
+
+nav a.active{
+border-bottom:2px solid white;
+}
+
+.hire-btn{
+
+background:linear-gradient(90deg,#7ed6a8,#4cc2a2);
+border:none;
+padding:12px 25px;
+border-radius:25px;
+color:white;
+cursor:pointer;
+font-weight:600;
+
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section{
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:60px 80px;
+
+}
+
+.contact-left{
+width:50%;
+}
+
+.contact-left h1{
+font-size:60px;
+margin-bottom:25px;
+}
+
+.contact-left h2{
+margin-bottom:10px;
+}
+
+.contact-left p{
+opacity:.8;
+margin-bottom:10px;
+}
+
+.contact-left h3{
+margin-top:25px;
+margin-bottom:10px;
+}
+
+
+/* FORM */
+
+form input,
+form textarea{
+
+width:100%;
+padding:15px;
+margin-bottom:12px;
+border-radius:10px;
+border:none;
+background:rgba(255,255,255,.1);
+color:white;
+
+}
+
+textarea{
+height:120px;
+resize:none;
+}
+
+.send-btn{
+
+background:linear-gradient(90deg,#7ed6a8,#4cc2a2);
+border:none;
+padding:14px;
+width:100%;
+border-radius:25px;
+color:white;
+font-size:16px;
+cursor:pointer;
+
+}
+
+
+/* CONTACT INFO */
+
+.contact-info{
+margin-top:25px;
+}
+
+.contact-info p{
+
+margin:8px 0;
+opacity:.85;
+
+}
+
+.contact-info i{
+margin-right:10px;
+}
+
+
+/* RIGHT SIDE */
+
+.contact-right{
+
+position:relative;
+width:40%;
+display:flex;
+justify-content:center;
+
+}
+
+.person{
+
+width:350px;
+border-radius:10px;
+
+}
+
+
+/* MESSAGE BUBBLE */
+
+.message-bubble{
+
+position:absolute;
+top:50px;
+left:30px;
+background:white;
+color:#4b63ff;
+width:80px;
+height:80px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
